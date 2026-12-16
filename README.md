@@ -5,7 +5,7 @@
   <p>Real-time arcade inputs for Super Street Fighter II Turbo replays and live spectating.</p>
   <p>
     <a href="https://github.com/evoralph/Fightcade-Input-Overlay/releases/latest"><img src="https://img.shields.io/github/v/release/evoralph/Fightcade-Input-Overlay?style=flat-square&label=Release&color=F7C843" alt="Latest release"></a>
-    <a href="https://github.com/evoralph/Fightcade-Input-Overlay/releases"><img src="https://img.shields.io/github/downloads/evoralph/Fightcade-Input-Overlay/total?style=flat-square&color=F7C843" alt="Downloads"></a>
+    <a href="https://github.com/evoralph/Fightcade-Input-Overlay/releases/latest"><img src="https://img.shields.io/github/downloads/evoralph/Fightcade-Input-Overlay/v1.0.0/Fightcade_Input_Overlay_v1.0.0.zip?style=flat-square&label=Downloads&color=F7C843" alt="Downloads"></a>
     <img src="https://img.shields.io/badge/Platform-Windows-2479B9?style=flat-square" alt="Windows">
     <img src="https://img.shields.io/badge/Game-ST%20%2F%20SSF2X-4F657A?style=flat-square" alt="ST and SSF2X">
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-F7C843?style=flat-square" alt="MIT License"></a>
