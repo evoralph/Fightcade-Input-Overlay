@@ -17,7 +17,7 @@
 
 ## Download
 
-**[⬇ Download the latest release](https://github.com/evoralph/Fightcade-Input-Overlay/releases/latest)**
+**[⬇ Download the latest release](https://github.com/evoralph/Fightcade-Input-Overlay/releases/latest/download/Fightcade_Input_Overlay_v1.0.0.zip)**
 
 Current release: **v1.0.0** | Portable Windows ZIP
 
