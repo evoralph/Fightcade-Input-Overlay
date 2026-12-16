@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Fightcade Input Overlay — Vibecoded by EVORALPH" width="100%">
+  <img src="assets/banner-rev1.png" alt="Fightcade Input Overlay — Vibecoded by EVORALPH" width="100%">
   <h1>FIGHTCADE / INPUT OVERLAY</h1>
   <p><strong>VIBECODED BY EVORALPH</strong></p>
   <p>Real-time arcade inputs for Super Street Fighter II Turbo replays and live spectating.</p>
